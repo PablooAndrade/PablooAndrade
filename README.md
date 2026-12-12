@@ -1,73 +1,49 @@
-<!-- Previous yellow banner preserved in assets/hero.svg. -->
 <p align="center">
-  <img src="./assets/tokyo-pixel.gif" alt="A Japanese street in pixel art, with cherry blossoms and city lights at night" width="100%" />
+  <img src="./assets/tokyo-pixel.gif" alt="A Japanese street lined with cherry blossoms in pixel art" width="100%" />
 </p>
 
-<p align="center">
-  <strong>Web applications, thoughtful interfaces and the systems behind them.</strong>
-</p>
+# Pablo de Andrade
 
-### 01 · About me
+I'm a **full-stack developer based in Brazil** and a partner in a software company. I also work on projects in Europe. My team and I work with companies that average **R$30 million in annual revenue (about US$5.2 million)**.[^fx] We help their sales and operations teams bring scattered records into one place and trace a number on a dashboard back to the orders behind it.
 
-I'm **Pablo de Andrade**, a software developer based in **Brazil**, working on projects in Europe. I build web applications, dashboards and integrations, from the user interface through to the backend.
+## Asking a dashboard a question
 
-I work primarily with **TypeScript, React and Next.js**, with **Tailwind CSS** for styling. For backend services and data workflows, I use **Node.js, Python, PostgreSQL and Supabase**.
+*“Who sold the most last month?”* sounds simple until you have to decide what counts as a sale. A rep can lead by order value and come second by invoiced revenue. In a dashboard I've been working on, a manager can choose the measure, see the ranking, then drill into one rep's products or customers for the same period.
 
-Most of my work is in private repositories. Here you'll find an overview of my stack and the kind of software I enjoy building.
+I'm also working on an **AI chatbot** for that dashboard. In the local pilot, you can ask a follow-up like *“Which dates does that ranking cover?”* A small Qwen model running through llama.cpp helps interpret the request. The dashboard queries the underlying records and supplies the figures, filters and source link. That lets people explore a dataset much larger than the model's context window and still check the answer against the original report.
+
+## My stack
+
+**Frontend & interface design**
+
+<img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js and Tailwind CSS" width="220" />
+
+TypeScript · React · Next.js · Tailwind CSS · React Server Components · CSS container queries · Recharts · Lucide · Vite
+
+**Backend & data**
+
+<img src="./assets/stack-backend.svg" alt="Node.js, Python, PostgreSQL and Supabase" width="220" />
+
+Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · pandas
+
+| What I'm working on | Tools I use |
+| --- | --- |
+| Local AI inference | Qwen · llama.cpp |
+| Operational data collection and report exports | AppSheet · PptxGenJS |
+| Packaging and deployment | Docker · Vercel |
+| Browser and unit testing | Playwright · Vitest |
 
 <p align="center">
   <a href="https://tenor.com/view/deku-izuku-midoriya-my-hero-academia-green-lightning-power-gif-13935625">
-    <img src="./assets/deku.gif" alt="Deku from My Hero Academia, smiling with green lightning around him" width="220" height="220" />
+    <img src="./assets/deku.gif" alt="Deku smiling with green lightning around him" width="160" />
   </a>
-  <br />
-  <sub>One problem at a time. One commit at a time.</sub>
+  <a href="https://tenor.com/view/anime-thumbs-up-approve-all-might-gif-10138734">
+    <img src="./assets/all-might.gif" alt="All Might giving a thumbs-up" width="200" />
+  </a>
   <br />
   <strong>PLUS ULTRA.</strong>
 </p>
 
----
+[^fx]: USD equivalent rounded using the December 11, 2026 PTAX selling rate of R$5.7407 per US dollar. [Exchange rate history](https://moed.as/ptax/mensal/usd/2026/12.html)
 
-### 02 · My stack
-
-**Frontend & user experience**
-
-<p>
-  <img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js and Tailwind CSS" width="220" />
-</p>
-
-TypeScript · React · Next.js · Tailwind CSS
-
-**Backend & data**
-
-<p>
-  <img src="./assets/stack-backend.svg" alt="Node.js, Python, PostgreSQL and Supabase" width="220" />
-</p>
-
-Node.js · Python · PostgreSQL · Supabase
-
-**Also in my toolkit:** Vite, Fastify, FastAPI, Pandas and Recharts.<br />
-**Testing:** Playwright and Vitest.
-
----
-
-### 03 · What I build
-
-- **Web applications** — interfaces that are easy to navigate and pleasant to use.
-- **Dashboards & data tools** — making information easier to explore, understand and act on.
-- **APIs & integrations** — connecting services and supporting the workflows behind the interface.
-
-<p align="center">
-  <a href="https://tenor.com/view/anime-thumbs-up-approve-all-might-gif-10138734">
-    <img src="./assets/all-might.gif" alt="All Might from My Hero Academia, smiling and giving a thumbs-up" width="280" />
-  </a>
-  <br />
-  <sub>On to the next challenge.</sub>
-</p>
-
-<p align="center">
-  <code>BUILD → LEARN → IMPROVE → REPEAT</code>
-</p>
-
-<p align="center">
-  <sub>Banner: <a href="https://tenor.com/view/landscape-city-life-japan-pixel-gif-12746051">Tenor / cyndaye</a> · GIFs: My Hero Academia · <a href="https://tenor.com/view/deku-izuku-midoriya-my-hero-academia-green-lightning-power-gif-13935625">Deku / Tenor</a> · <a href="https://tenor.com/view/anime-thumbs-up-approve-all-might-gif-10138734">All Might / Tenor</a> · Icons: <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
-</p>
+<sub>Banner by <a href="https://tenor.com/view/landscape-city-life-japan-pixel-gif-12746051">cyndaye on Tenor</a> · GIFs from My Hero Academia · Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
