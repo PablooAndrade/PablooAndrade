@@ -16,13 +16,13 @@ I'm also working on an **AI chatbot** for that dashboard. In the local pilot, yo
 
 **Frontend & interface design**
 
-<img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js and Tailwind CSS" width="220" />
+<img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js, Tailwind CSS, JavaScript, HTML, CSS, Vite, Vitest and npm" width="554" />
 
 TypeScript · React · Next.js · Tailwind CSS · React Server Components · CSS container queries · Recharts · Lucide · Vite
 
 **Backend & data**
 
-<img src="./assets/stack-backend.svg" alt="Node.js, Python, PostgreSQL and Supabase" width="220" />
+<img src="./assets/stack-backend.svg" alt="Node.js, Python, PostgreSQL, Supabase, SQLite, FastAPI, Docker, Vercel, Git and Bash" width="554" />
 
 Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · pandas
 
@@ -34,11 +34,8 @@ Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · p
 | Browser and unit testing | Playwright · Vitest |
 
 <p align="center">
-  <a href="https://tenor.com/view/deku-izuku-midoriya-my-hero-academia-green-lightning-power-gif-13935625">
-    <img src="./assets/deku.gif" alt="Deku smiling with green lightning around him" width="160" />
-  </a>
-  <a href="https://tenor.com/view/anime-thumbs-up-approve-all-might-gif-10138734">
-    <img src="./assets/all-might.gif" alt="All Might giving a thumbs-up" width="200" />
+  <a href="https://tenor.com/view/todoroki-shoto-ice-fire-quirk-gif-18499971">
+    <img src="./assets/todoroki.gif" alt="Shoto Todoroki surrounded by ice and fire" width="400" />
   </a>
   <br />
   <strong>PLUS ULTRA.</strong>
@@ -46,4 +43,4 @@ Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · p
 
 [^fx]: USD equivalent rounded using the December 11, 2026 PTAX selling rate of R$5.7407 per US dollar. [Exchange rate history](https://moed.as/ptax/mensal/usd/2026/12.html)
 
-<sub>Banner by <a href="https://tenor.com/view/landscape-city-life-japan-pixel-gif-12746051">cyndaye on Tenor</a> · GIFs from My Hero Academia · Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
+<sub>Banner by <a href="https://tenor.com/view/landscape-city-life-japan-pixel-gif-12746051">cyndaye on Tenor</a> · Shoto Todoroki GIF from My Hero Academia · Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
