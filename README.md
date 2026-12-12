@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/tokyo-pixel.gif" alt="A Japanese street lined with cherry blossoms in pixel art" width="100%" />
+  <img src="./assets/gohan-ssj2.gif" alt="Super Saiyan 2 Gohan with lightning flashing around his face" width="100%" />
 </p>
 
 # Pablo de Andrade
@@ -16,9 +16,9 @@ I'm also working on an **AI chatbot** for that dashboard. In the local pilot, yo
 
 **Frontend & interface design**
 
-<img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js, Tailwind CSS, JavaScript, HTML, CSS, Vite, Vitest and npm" width="554" />
+<img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js, Tailwind CSS, TanStack Query, Playwright, Motion, Vite, Vitest and npm" width="554" />
 
-TypeScript · React · Next.js · Tailwind CSS · React Server Components · CSS container queries · Recharts · Lucide · Vite
+TypeScript · React · Next.js · Tailwind CSS · React Server Components · CSS container queries · TanStack Query · Playwright · Motion · Recharts · Lucide · Vite
 
 **Backend & data**
 
@@ -43,4 +43,4 @@ Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · p
 
 [^fx]: USD equivalent rounded using the December 11, 2026 PTAX selling rate of R$5.7407 per US dollar. [Exchange rate history](https://moed.as/ptax/mensal/usd/2026/12.html)
 
-<sub>Banner by <a href="https://tenor.com/view/landscape-city-life-japan-pixel-gif-12746051">cyndaye on Tenor</a> · Shoto Todoroki GIF from My Hero Academia · Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
+<sub>Gohan banner adapted from <a href="https://tenor.com/view/ssj2-gohan-stare-dbz-anime-gif-6760553577777477604">theluchali on Tenor</a> · Shoto Todoroki GIF from My Hero Academia · Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> and <a href="https://svgl.app/">SVGL</a></sub>
