@@ -12,19 +12,33 @@ I'm a **full-stack developer based in Brazil** and a partner in a software compa
 
 I'm also working on an **AI chatbot** for that dashboard. In the local pilot, you can ask a follow-up like *“Which dates does that ranking cover?”* A small Qwen model running through llama.cpp helps interpret the request. The dashboard queries the underlying records and supplies the figures, filters and source link. That lets people explore a dataset much larger than the model's context window and still check the answer against the original report.
 
-## My stack
+<h2 align="center">My stack</h2>
 
-**Frontend & interface design**
+<p align="center"><strong>Frontend &amp; interface design</strong></p>
 
-<img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js, Tailwind CSS, TanStack Query, Playwright, Motion, Vite, Vitest and npm" width="554" />
+<p align="center">
+  <img src="./assets/stack-interface.svg" alt="TypeScript, React, Next.js, Tailwind CSS, TanStack Query, Playwright, Motion, Vite, Vitest and npm" width="642" />
+</p>
 
-TypeScript · React · Next.js · Tailwind CSS · React Server Components · CSS container queries · TanStack Query · Playwright · Motion · Recharts · Lucide · Vite
+<p align="center">
+  TypeScript · React · Next.js · Tailwind CSS · React Server Components · CSS container queries · TanStack Query · Playwright · Motion · Recharts · Lucide · Vite
+</p>
 
-**Backend & data**
+<br />
 
-<img src="./assets/stack-backend.svg" alt="Node.js, Python, PostgreSQL, Supabase, SQLite, FastAPI, Docker, Vercel, Git and Bash" width="554" />
+<p align="center"><strong>Backend &amp; data</strong></p>
 
-Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · pandas
+<p align="center">
+  <img src="./assets/stack-backend.svg" alt="Node.js, Python, PostgreSQL, Supabase, SQLite, FastAPI, Docker, Vercel, Git and Bash" width="642" />
+</p>
+
+<p align="center">
+  Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · pandas
+</p>
+
+<br />
+
+<div align="center">
 
 | What I'm working on | Tools I use |
 | --- | --- |
@@ -32,6 +46,10 @@ Node.js · Python · PostgreSQL · Supabase · SQLite · Fastify · FastAPI · p
 | Operational data collection and report exports | AppSheet · PptxGenJS |
 | Packaging and deployment | Docker · Vercel |
 | Browser and unit testing | Playwright · Vitest |
+
+</div>
+
+<br />
 
 <p align="center">
   <a href="https://tenor.com/view/todoroki-shoto-ice-fire-quirk-gif-18499971">
