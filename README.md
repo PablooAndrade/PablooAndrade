@@ -55,8 +55,6 @@ I'm also working on an **AI chatbot** for that dashboard. In the local pilot, yo
   <a href="https://tenor.com/view/todoroki-shoto-ice-fire-quirk-gif-18499971">
     <img src="./assets/todoroki.gif" alt="Shoto Todoroki surrounded by ice and fire" width="400" />
   </a>
-  <br />
-  <strong>PLUS ULTRA.</strong>
 </p>
 
 [^fx]: USD equivalent rounded using the December 11, 2026 PTAX selling rate of R$5.7407 per US dollar. [Exchange rate history](https://moed.as/ptax/mensal/usd/2026/12.html)
