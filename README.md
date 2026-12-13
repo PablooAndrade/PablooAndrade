@@ -2,11 +2,11 @@
   <img src="./assets/gohan-ssj2.gif" alt="Super Saiyan 2 Gohan with lightning flashing around his face" width="100%" />
 </p>
 
-# Pablo de Andrade
+<h1 align="center">Pablo de Andrade</h1>
 
 I'm a **full-stack developer based in Brazil** and a partner in a software company. I also work on projects in Europe. My team and I work with companies that average **R$30 million in annual revenue (about US$5.2 million)**.[^fx] We help their sales and operations teams bring scattered records into one place and trace a number on a dashboard back to the orders behind it.
 
-## Asking a dashboard a question
+<h2 align="center">Asking a dashboard a question</h2>
 
 *“Who sold the most last month?”* sounds simple until you have to decide what counts as a sale. A rep can lead by order value and come second by invoiced revenue. In a dashboard I've been working on, a manager can choose the measure, see the ranking, then drill into one rep's products or customers for the same period.
 
